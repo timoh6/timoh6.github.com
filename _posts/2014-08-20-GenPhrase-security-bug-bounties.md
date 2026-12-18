@@ -22,7 +22,7 @@ The **$100 bounty** is split into smaller categories as follows:
 
 <p><span class="label label-info">28 Aug 2014</span> <span class="text-muted">Bounties for category 1 and 2 bugs were raised.</span></p>
 
-<p><span class="label label-warning">18 Dec 2026</span> <span class="text-muted">The GenPhrase security bug bounty program is closed, as GenPhrase is no longer maintained by me.</span></p>
+<p><span class="label label-danger" style="background-color:#b94a48">18 Dec 2026</span> <span class="text-muted">The GenPhrase security bug bounty program is closed, as GenPhrase is no longer maintained by me.</span></p>
 
 Bugs caused by a buggy (or malicious) system random number generator or "bad/invalid" wordlists added outside of the library are not subject to a bounty. Also, side-channels (i.e. in functions used to pick elements etc.) which are not practically exploitable are not subject to a bounty.
 
