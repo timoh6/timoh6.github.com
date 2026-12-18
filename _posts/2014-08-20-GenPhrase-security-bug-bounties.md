@@ -22,6 +22,8 @@ The **$100 bounty** is split into smaller categories as follows:
 
 <p><span class="label label-info">28 Aug 2014</span> <span class="text-muted">Bounties for category 1 and 2 bugs were raised.</span></p>
 
+<p><span class="label label-warning">18 Dec 2026</span> <span class="text-muted">The GenPhrase security bug bounty program is closed, as GenPhrase is no longer maintained by me.</span></p>
+
 Bugs caused by a buggy (or malicious) system random number generator or "bad/invalid" wordlists added outside of the library are not subject to a bounty. Also, side-channels (i.e. in functions used to pick elements etc.) which are not practically exploitable are not subject to a bounty.
 
 The target version of GenPhrase is always the latest tagged release on GitHub:
@@ -31,7 +33,7 @@ The target version of GenPhrase is always the latest tagged release on GitHub:
 Found a security bug?
 ---------------------
 
-Send an email to timoh6@gmail.com with description of the bug(s). If it is an applicable find, I'll send the payment to you (or whom you wish) via PayPal. You can send multiple bug reports in a single email, each will be awarded accordingly.
+The bug bounty program is closed and new bug reports are no longer awarded.
 
 About payments
 --------------
@@ -48,8 +50,9 @@ GenPhrase Security Bug Bounty Recipients
 ----------------------------------------
 
 1. **March 3. 2017**. Words being chosen on (slight/medium) non-uniform fashion, found by <a href="https://twitter.com/solardiz/with_replies">Solar Designer</a>. 20 USD Bitcoin payment was made to <a href="https://archive.org/donate/bitcoin.php">The Internet Archive</a> by the request of Solar Designer.
+2. **December 18. 2026**. Passphrases containing less entropy than requested when MbToggleCaseFirst was configured with a non-default probability pool size, found by Lukmana. Fixed in GenPhrase 1.2.2. 20 EUR PayPal payment was made to Lukmana.
 
-**The security bug bounty will be active until further notice.**
+**The security bug bounty program was closed on December 18. 2026.**
 
 <p class="text-muted"><small>This security bug bounty page was inspired by <a href="http://www.tarsnap.com/bugbounty.html">Tarsnap Bug Bounties</a>.</small></p>
 
